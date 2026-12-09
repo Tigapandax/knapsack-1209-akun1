@@ -123,6 +123,7 @@ def swar_val(items, W, V):
     return 0
 
 def solve(ws, vs, W):
+    if W == 0 or not ws: return 0
     if sum(ws) <= W: return sum(vs)
     it = [(w, v) for w, v in zip(ws, vs) if w <= W and v > 0]
     if not it: return 0
